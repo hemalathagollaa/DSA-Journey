@@ -1,0 +1,21 @@
+# Java compiled files
+*.class
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Build output
+target/
+build/
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+# Keep account-specific LeetCode export metadata local
+/LeetCode/EXPORT-INFO.txt
